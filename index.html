@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Wedding invitation for Eleanor & James – June 14, 2026" />
+  <title>Eleanor & James | June 14, 2026</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Lato:wght@300;400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Floating petals -->
+  <div class="petals" aria-hidden="true">
+    <span class="petal"></span>
+    <span class="petal"></span>
+    <span class="petal"></span>
+    <span class="petal"></span>
+    <span class="petal"></span>
+    <span class="petal"></span>
+  </div>
+
+  <main class="invitation">
+
+    <!-- Hero -->
+    <section class="hero">
+      <div class="monogram" aria-hidden="true">E &amp; J</div>
+      <p class="eyebrow">Together with their families</p>
+      <h1 class="names">Eleanor<br /><span class="amp">&amp;</span><br />James</h1>
+      <p class="tagline">request the honour of your presence<br />at their wedding celebration</p>
+    </section>
+
+    <!-- Divider -->
+    <div class="divider" aria-hidden="true"><span></span><svg viewBox="0 0 40 20" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M20 2 C14 2 8 10 2 10 C8 10 14 18 20 18 C26 18 32 10 38 10 C32 10 26 2 20 2Z" fill="currentColor"/></svg><span></span></div>
+
+    <!-- Date & Venue -->
+    <section class="details">
+      <div class="detail-block">
+        <p class="detail-label">Date</p>
+        <p class="detail-value">Sunday, June 14</p>
+        <p class="detail-sub">2026</p>
+      </div>
+      <div class="detail-block">
+        <p class="detail-label">Ceremony</p>
+        <p class="detail-value">4:00 PM</p>
+        <p class="detail-sub">Doors open at 3:30</p>
+      </div>
+      <div class="detail-block">
+        <p class="detail-label">Reception</p>
+        <p class="detail-value">6:00 PM</p>
+        <p class="detail-sub">Dinner & Dancing</p>
+      </div>
+    </section>
+
+    <!-- Venue -->
+    <section class="venue">
+      <div class="venue-inner">
+        <p class="detail-label">Venue</p>
+        <h2 class="venue-name">The Rosewood Estate</h2>
+        <p class="venue-address">142 Blossom Hill Lane<br />Ashford, Vermont 05401</p>
+        <a class="map-link" href="https://maps.google.com/?q=Ashford+Vermont" target="_blank" rel="noopener">View on Map &rarr;</a>
+      </div>
+    </section>
+
+    <!-- Divider -->
+    <div class="divider divider--flip" aria-hidden="true"><span></span><svg viewBox="0 0 40 20" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M20 2 C14 2 8 10 2 10 C8 10 14 18 20 18 C26 18 32 10 38 10 C32 10 26 2 20 2Z" fill="currentColor"/></svg><span></span></div>
+
+    <!-- Story -->
+    <section class="story">
+      <blockquote>
+        "He asked for directions; I gave him my heart instead."
+      </blockquote>
+      <p class="story-body">
+        Eleanor and James met on a rainy Tuesday in a little bookshop in Burlington. What started as a borrowed umbrella became a shared life. Five years later, they can't wait to celebrate with the people they love most.
+      </p>
+    </section>
+
+    <!-- Countdown -->
+    <section class="countdown" aria-label="Countdown to wedding day">
+      <p class="detail-label">Counting down</p>
+      <div class="countdown-grid">
+        <div class="countdown-unit">
+          <span class="countdown-num" id="cd-days">—</span>
+          <span class="countdown-lbl">days</span>
+        </div>
+        <div class="countdown-unit">
+          <span class="countdown-num" id="cd-hours">—</span>
+          <span class="countdown-lbl">hours</span>
+        </div>
+        <div class="countdown-unit">
+          <span class="countdown-num" id="cd-mins">—</span>
+          <span class="countdown-lbl">minutes</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- RSVP -->
+    <section class="rsvp" id="rsvp">
+      <p class="eyebrow">Kindly reply by May 1, 2026</p>
+      <h2 class="rsvp-heading">RSVP</h2>
+
+      <form class="rsvp-form" id="rsvpForm" novalidate>
+        <div class="field">
+          <label for="name">Full Name</label>
+          <input type="text" id="name" name="name" placeholder="Your name" autocomplete="name" required />
+          <span class="field-error" id="name-error"></span>
+        </div>
+        <div class="field">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="you@example.com" autocomplete="email" required />
+          <span class="field-error" id="email-error"></span>
+        </div>
+        <div class="field">
+          <label>Attendance</label>
+          <div class="radio-group">
+            <label class="radio-label">
+              <input type="radio" name="attendance" value="yes" required />
+              <span class="radio-custom"></span>
+              Joyfully accepts
+            </label>
+            <label class="radio-label">
+              <input type="radio" name="attendance" value="no" />
+              <span class="radio-custom"></span>
+              Regretfully declines
+            </label>
+          </div>
+          <span class="field-error" id="attendance-error"></span>
+        </div>
+        <div class="field" id="guests-field">
+          <label for="guests">Number of guests (including yourself)</label>
+          <select id="guests" name="guests">
+            <option value="1">1</option>
+            <option value="2">2</option>
+            <option value="3">3</option>
+            <option value="4">4</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="dietary">Dietary requirements <span class="optional">(optional)</span></label>
+          <input type="text" id="dietary" name="dietary" placeholder="e.g. vegetarian, gluten-free" />
+        </div>
+        <div class="field">
+          <label for="message">Message to the couple <span class="optional">(optional)</span></label>
+          <textarea id="message" name="message" placeholder="Share your warm wishes…" rows="3"></textarea>
+        </div>
+        <button type="submit" class="btn-submit">
+          <span class="btn-text">Send RSVP</span>
+          <span class="btn-spinner" aria-hidden="true"></span>
+        </button>
+      </form>
+
+      <!-- Success state -->
+      <div class="rsvp-success" id="rsvpSuccess" hidden>
+        <div class="success-icon" aria-hidden="true">&#10003;</div>
+        <h3>Thank you!</h3>
+        <p id="successMsg">We can't wait to celebrate with you.</p>
+      </div>
+    </section>
+
+    <!-- Gift registry -->
+    <section class="registry">
+      <p class="detail-label">Registry</p>
+      <p class="registry-body">Your presence is the greatest gift. If you wish to honour us further, we have a small registry at <strong>Crate &amp; Barrel</strong> and a honeymoon fund.</p>
+      <div class="registry-links">
+        <a class="btn-outline" href="#" onclick="return false;">Crate &amp; Barrel</a>
+        <a class="btn-outline" href="#" onclick="return false;">Honeymoon Fund</a>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <p class="monogram small" aria-hidden="true">E &amp; J</p>
+      <p>June 14, 2026 &bull; Ashford, Vermont</p>
+      <p class="footer-note">Please share this invitation with family &amp; friends.</p>
+    </footer>
+
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
